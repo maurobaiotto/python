@@ -7,5 +7,5 @@ mm = num * 1000
 km = num / 1000
 hm = num / 100
 dm = num / 10
-print(f'km: {num / 1000}km\nhm: {num / 100}hm\ndam: {num / 10}')
-print(f'Metros: {num}m\nDecimetros: {num*10:.0f}\nCentímetros: {num*100:.0f}cm\nMilimetros: {num*1000:.0f}mm ')
+print(f'km: {num / 1000}\nhm: {num / 100}\ndam: {num / 10}')
+print(f'm: {num}\ndm: {num*10:.0f}\ncm: {num*100:.0f}\nmm: {num*1000:.0f} ')
