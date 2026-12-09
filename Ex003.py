@@ -13,3 +13,11 @@ print('Soma: {}+{}={}'.format(n3, n4, s2))
 print('A soma entre {} e {} é {}'.format(n3, n4, n3 + n4))
 print(f'Soma: {n3}+{n4}={s2:.2f}')
 print('Soma: {}+{}={}'.format(n3, n4, round(s2,2)))
+
+# + Adição, - Subtração, * Multiplicação, / divisão, ** Potência, // Divisão inteira e % Resto da divisão(Mod)
+
+# Precedência
+# 1 ()
+# 2 **
+# 3 * / // %
+# 4 + -
