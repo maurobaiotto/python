@@ -6,10 +6,10 @@ print('Cálculo de locadora - km x dias')
 qtdeDias = int(input('Informe a quantidade de dias: '))
 qtdeKm   = float(input('Informe a quantidade de km rodados km: '))
 # pagar = qtde dias R$60 * kms rodados * 0.15
-print(f'Total a pagar por {qtdeKm} km e por {qtdeDias} dias é de R$ {((qtdeKm * 0.15) + (qtdeDias * 60)):.2f}')
+print(f'Total a pagar por {qtdeKm} km e por {qtdeDias} dias é de R${((qtdeKm * 0.15) + (qtdeDias * 60)):.2f}')
 vlrDias = qtdeDias * 60
 vlrKm   = qtdeKm   * 0.15
 vlrTotal = vlrKm + vlrDias
 print(f'Vlr dos Kms: {vlrKm:.2f}')
 print(f'Vlr dos dias: {vlrDias:.2f}')
-print(f'Total a pagar: {vlrTotal:.2f}')
+print(f'Total a pagar: R${vlrTotal:.2f}')
